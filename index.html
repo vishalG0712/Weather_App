@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weather App</title>
+  <link rel="shortcut icon" href="weather.png" type="image/x-icon">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-gradient-to-br from-blue-300 via-indigo-400 to-purple-500 flex items-center justify-center p-6">
+
+  <div class="max-w-2xl w-full text-white">
+    <h1 class="text-3xl font-bold text-center mb-6">🌦 WeatherNow</h1>
+    <div class="bg-white/20 p-4 rounded-xl flex gap-2">
+      <input id="locationInput" type="text" placeholder="Enter city Name"
+             class="flex-1 bg-transparent outline-none text-white p-2" />
+      <button id="searchBtn" class="bg-blue-500 px-4 py-2 rounded-lg">Search</button>
+    </div>
+
+    <p id="error" class="hidden mt-3 text-red-300"></p>
+
+    <div id="result" class="hidden mt-6 bg-white/10 p-4 rounded-xl">
+      <div id="currentWeather"></div>
+      <div id="forecast" class="mt-6"></div>
+    </div>
+  </div>
+<script src="script.js"></script>
+</body>
+
